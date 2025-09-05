@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boise Outdoor Center</title>
+    <!-- Boilerplate CSS reset -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <!-- Links stylesheet  -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <!-- The website users see starts here -->
+  <body>
+    <!-- Website header with logo and title -->
+    <header>
+      <img src="images/boc-logo.svg" alt="Boise Outdoor Center logo" />
+      <h2>Boise Outdoor Center</h2>
+    </header>
+    <main>
+      <!-- Hero Section -->
+      <!-- Let's add a picture and make this responsive! (soon)-->
+      <section class="hero">
+        <h1>Discover Outdoor Activities for Wellness & Community</h1>
+        <p>
+          Connect with nature and build community through therapeutic outdoor
+          experiences in Boise. From paddle sports to roller derby, find
+          activities that support your well-being and personal growth.
+        </p>
+      </section>
+      <!-- About Section -->
+      <!-- Let's add a picture and make this responsive! (soon)-->
+      <section class="about">
+        <h2>What We Offer</h2>
+        <p>
+          Boise Outdoor Center connects people with outdoor activities that
+          promote healing, wellness, and community connection. We believe that
+          nature and movement are powerful tools for personal growth and
+          recovery.
+        </p>
+        <p>
+          We feature local organizations and resources that offer free events,
+          classes, and support groups. Our goal is to make outdoor wellness
+          accessible to everyone in the Boise community.
+        </p>
+      </section>
+      <!-- Activities Section -->
+      <section class="activities">
+        <!-- Activities List - add/remove items -->
+        <h2>Activities & Resources</h2>
+        <ul class="activities-list">
+          <li>Paddle sports and water safety</li>
+          <li>Kayaking 101 classes</li>
+          <li>Roller skating and derby</li>
+          <li>Therapeutic outdoor experiences</li>
+          <li>Community support groups</li>
+          <li>Free workshops and speakers</li>
+          <li>Wellness-focused outdoor adventures</li>
+        </ul>
+      </section>
+      <!-- Contact Section -->
+      <section class="contact">
+        <h2>Get In Touch</h2>
+        <p>
+          Ready to explore outdoor wellness activities? We'd love to connect
+          with you.
+        </p>
+
+        <!-- Contact form using Web3Forms -->
+        <form
+          class="contact-form"
+          action="https://api.web3forms.com/submit"
+          method="POST"
+        >
+          <!-- Replace YOUR_ACCESS_KEY_HERE with your actual Web3Forms access key -->
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+
+          <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="your.email@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell us about your interests or questions..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2025 Boise Outdoor Center.</p>
+      <p>Wellness through outdoor community.</p>
+    </footer>
+    <!-- Loading JavaScript functionality -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

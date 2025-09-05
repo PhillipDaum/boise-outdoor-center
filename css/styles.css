@@ -1,0 +1,126 @@
+/* Font import from Google Fonts https://fonts.google.com/ - uses @import method*/
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Root variables, change these to change your color scheme */
+/* try using https://coolors.co/ */
+:root {
+    --background-main: #f8f9fa;   /* Light gray background */
+    --background-header-footer: #83bbfb;   /* Light blue background */
+    --background-section: #f7ceb2;    /* Warm peach */
+
+    --button-color: #1a4d2e;    /* Darker forest green */
+
+    --border-primary: #2c5f41;      /* Forest green */
+
+    --white: #fff;
+    
+    /* Font Variables */
+    --sans-serif: 'Roboto', sans-serif;     /* Can change to any Google Font */
+    --serif: 'Merriweather', serif;    /* Can change to any Google Font */
+}
+
+body {
+    font-family: var(--serif); /* adds font to all text in body */
+    margin: 0; /* removes margin from body */
+    background-color: var(--background-main);
+}
+
+/* Selects all headings, give them sans-serif font */
+h1, h2, h3, h4 {
+    font-family: var(--sans-serif); 
+}
+
+header {
+    padding: 1rem;
+    border-bottom: 3px solid var(--border-primary); /* border width, border type, border color */
+    background-color: var(--background-header-footer);
+    /* next 3 properties make items line up horizontally and centered */
+    display: flex; 
+    gap: 2rem;
+    align-items: center;
+}
+
+header img {
+    max-width: 5rem;
+}
+
+header h2 {
+    font-size: 3rem;
+}
+
+/* styles all section elements*/
+section {
+    background-color: var(--background-section);
+    border-radius: 1rem; /* rounds corners */
+    padding: 1rem;
+    margin: 1rem;
+}
+
+/* Get in Touch section */
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Form styling */
+form {
+    max-width: 50rem;
+    font-family: var(--sans-serif);
+    width: 100%; /* Sets width to 100% of parent element */
+}
+
+/* Form labels */
+form label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: bold;
+    color: var(--border-primary);
+}
+
+/* This is a descendant selector, it selects all input elements that are children of form elements */
+form input {
+    width: 100%;
+    height: 2rem;
+    padding: .5rem;
+    margin-bottom: .5rem;
+    border: 2px solid var(--border-primary);
+    border-radius: 0.25rem;
+}
+
+/* Selects all textarea elements that are children of form elements*/
+form textarea {
+    width: 100%;
+    padding: .5rem;
+    margin-bottom: .5rem;
+    border: 2px solid var(--border-primary);
+    border-radius: 0.25rem;
+    font-family: var(--serif);
+}
+
+form button {
+    background-color: var(--button-color);
+    color: var(--white); /* color property is the font color */
+    font-family: var(--sans-serif);
+    font-weight: bold;
+    border: none;
+    border-radius: .5rem;
+    padding: 1rem;
+    cursor: pointer;
+    display: inline-block;
+    text-transform: uppercase;
+}
+
+form button:hover {
+    background-color: var(--white);
+    color: var(--button-color);
+}
+
+/* Footer */
+.footer {
+    background-color: var(--background-header-footer);
+    text-align: center;
+    padding: 1rem;
+    border-top: 3px solid var(--border-primary);
+}
